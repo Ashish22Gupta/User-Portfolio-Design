@@ -8,7 +8,7 @@
 
 A modern, feature-rich dashboard built with React, Tailwind CSS, and Chart.js.
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-View_Site-4F46E5?style=for-the-badge&logo=netlify&logoColor=white)](https://your-site-name.netlify.app)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-View_Site-4F46E5?style=for-the-badge&logo=netlify&logoColor=white)]([https://your-site-name.netlify.app](https://new-user-dashboard.netlify.app/))
 
 </div>
 

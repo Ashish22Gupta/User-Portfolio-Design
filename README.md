@@ -68,5 +68,5 @@ A modern, feature-rich dashboard built with React, Tailwind CSS, and Chart.js.
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/lumen-dashboard.git
-cd lumen-dashboard
+git clone https://github.com/Ashish22Gupta/User-Portfolio-Design.git
+cd User-Portfolio-Design

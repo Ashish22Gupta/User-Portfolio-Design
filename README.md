@@ -1,4 +1,4 @@
-# 🚀 Lumen Dashboard
+# 🚀 Dashboard
 
 <div align="center">
 

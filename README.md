@@ -7,7 +7,7 @@
 ![Chart.js](https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white)
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 
-A modern, feature-rich admin dashboard built with React, Tailwind CSS, and Chart.js.
+A modern, feature-rich dashboard built with React, Tailwind CSS, and Chart.js.
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-View_Site-4F46E5?style=for-the-badge&logo=netlify&logoColor=white)](https://your-site-name.netlify.app)
 
